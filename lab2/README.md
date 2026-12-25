@@ -17,7 +17,7 @@
 | `generate.py` | Генератор входных матриц разных размеров |
 | `verify.py` | Проверка результата через NumPy |
 | `run_experiments.py` | Автоматический прогон всех экспериментов |
-| `plot.py` | Построение графиков по `results.csv` |
+| `graphs.py` | Построение графиков по `results.csv` |
 | `results.csv` | Таблица замеров времени |
 | `time_vs_threads.png` | График «время vs потоки» |
 | `speedup.png` | График ускорения |
@@ -42,7 +42,7 @@ python verify.py input_200.txt output_test.txt
 python run_experiments.py
 
 # построить графики
-python plot.py
+python graphs.py
 ```
 
 ## 4. Программная реализация
