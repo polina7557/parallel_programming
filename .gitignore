@@ -37,11 +37,13 @@
 *.exe
 *.out
 *.app
+lab3
 
 # Build directories
 build/
 Build/
 build-*/
+x64/
 
 # CMake generated files
 CMakeFiles/
@@ -67,9 +69,22 @@ vcpkg_installed/
 Testing/
 .cache/
 
-# Лабораторная 2 — большие матрицы
-**/input_*.txt
-**/output_*.txt
-**/x64/
-**/*.exe
-**/*.pdb
+# Visual Studio
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.slnx
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Лабораторные работы — входные/выходные файлы
+input_*.txt
+output_*.txt
+out_*.txt
+res_*.out
+res_*.err
+slurm-*.out
