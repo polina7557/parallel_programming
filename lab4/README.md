@@ -19,7 +19,7 @@
 - Время GPU замеряется через `std::chrono::steady_clock` вокруг вызова `launch_matmul` (включая `cudaMalloc`, `cudaMemcpy`, запуск ядра, `cudaDeviceSynchronize` и `cudaFree`).
 - Корректность проверяется сравнением `C_cpu` и `C_gpu` (вычисляется `max_diff`).
 
-Ключевой фрагмент кода — базовое CUDA-ядро:
+Первый важный фрагмент кода — базовое CUDA-ядро:
 
 ```cuda
 __global__ void matmul_kernel(const double* A, const double* B, double* C, int n) {
@@ -35,7 +35,7 @@ __global__ void matmul_kernel(const double* A, const double* B, double* C, int n
 }
 ```
 
-Ключевой фрагмент кода — tiled-ядро с разделяемой памятью:
+Второй важный фрагмент кода — tiled-ядро с разделяемой памятью:
 
 ```cuda
 __global__ void matmul_tiled(const double* A, const double* B, double* C, int n) {
