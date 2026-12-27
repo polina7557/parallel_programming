@@ -88,7 +88,9 @@ out_*.txt
 res_*.out
 res_*.err
 slurm-*.out
-
-input_*.txt
+input.txt
 output.txt
 experiment_results.txt
+Debug/
+Release/
+*.user
