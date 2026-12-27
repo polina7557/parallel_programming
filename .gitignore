@@ -36,6 +36,7 @@
 # Executables
 *.exe
 *.app
+a.out
 
 # Build directories
 build/
@@ -44,28 +45,14 @@ build-*/
 x64/
 objs/
 
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
-install_manifest.txt
-compile_commands.json
-
 # Temporary files
 *.tmp
 *.log
 *.bak
 *.swp
 
-# vcpkg
-vcpkg_installed/
-
 # debug information files
 *.dwo
-
-# test output & cache
-Testing/
-.cache/
 
 # Visual Studio
 *.vcxproj
@@ -82,7 +69,7 @@ Release/
 __pycache__/
 *.pyc
 
-# Лабораторные работы — входные/выходные файлы
+# Лабораторные работы — результаты/логи
 input_*.txt
 output_*.txt
 out_*.txt
@@ -93,8 +80,8 @@ input.txt
 output.txt
 experiment_results.txt
 
-# Lab 5 (ISPC / sqrt)
+# Lab 5: бинарники и скачанный ISPC
 prog4_sqrt/sqrt
-prog4_sqrt/sqrt_ispc.h
+prog4_sqrt/objs/
 prog4_sqrt/ispc-v*.tar.gz
 prog4_sqrt/ispc-v*/
