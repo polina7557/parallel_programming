@@ -35,21 +35,19 @@
 
 # Executables
 *.exe
-*.out
 *.app
-lab3
 
 # Build directories
 build/
 Build/
 build-*/
 x64/
+objs/
 
 # CMake generated files
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
-Makefile
 install_manifest.txt
 compile_commands.json
 
@@ -76,6 +74,9 @@ Testing/
 *.sln
 *.slnx
 .vs/
+Debug/
+Release/
+*.user
 
 # Python
 __pycache__/
@@ -91,6 +92,9 @@ slurm-*.out
 input.txt
 output.txt
 experiment_results.txt
-Debug/
-Release/
-*.user
+
+# Lab 5 (ISPC / sqrt)
+prog4_sqrt/sqrt
+prog4_sqrt/sqrt_ispc.h
+prog4_sqrt/ispc-v*.tar.gz
+prog4_sqrt/ispc-v*/
