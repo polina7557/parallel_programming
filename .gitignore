@@ -69,6 +69,11 @@ Release/
 __pycache__/
 *.pyc
 
+# Lab 1-4 артефакты
+*.ncu-rep
+*.ppm
+*.nsys-rep
+
 # Лабораторные работы — результаты/логи
 input_*.txt
 output_*.txt
