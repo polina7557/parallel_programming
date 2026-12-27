@@ -123,6 +123,9 @@ export void sqrt_ispc(uniform int N, uniform float initialGuess,
 
 ![График ускорения](plot_speedup.png)
 
+### График 3. Зависимость от объёма и числа задач
+
+![График масштабирования](plot_scaling.png)
 ---
 
 ## 6. Выводы
